@@ -1,0 +1,20 @@
+[
+    {
+        "id": 1,
+        "title": "Kapa Haka",
+        "description": "Traditional Māori performance",
+        "image": "kapa-haka.jpg"
+    },
+    {
+        "id": 2,
+        "title": "Wood Carving",
+        "description": "Workshop teaching authentic woodcarving techniques",
+        "image": "wood-carving.jpg"
+    },
+    {
+        "id": 3,
+        "title": "Hangi",
+        "description": "Māori earth oven cooked meal",
+        "image": "hangi.jpg"
+    }
+]
